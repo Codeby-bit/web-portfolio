@@ -1,6 +1,10 @@
-# Vishal Jain | Selected web projects
+# Vishal Jain | Design, web and business portfolio
 
-[View live portfolio](https://codeby-bit.github.io/web-portfolio/) · [Download both projects](https://github.com/Codeby-bit/web-portfolio/archive/refs/heads/main.zip) · [Homepage source](./index.html)
+[View live portfolio](https://codeby-bit.github.io/web-portfolio/) · [Download portfolio source](https://github.com/Codeby-bit/web-portfolio/archive/refs/heads/main.zip) · [Homepage source](./index.html)
+
+A personal portfolio featuring nine AI-assisted concept posters, two interactive demos, professional experience and downloadable CVs.
+
+## Interactive demos
 
 Two projects that turn user choices into transparent prices. Both run entirely in the browser using HTML, CSS and JavaScript, with no API keys, dependencies or build step.
 
