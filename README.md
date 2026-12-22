@@ -1,6 +1,6 @@
 # Vishal Jain | Selected web projects
 
-[Download both projects](https://github.com/Codeby-bit/web-portfolio/archive/refs/heads/main.zip) · [Homepage source](./index.html)
+[View live portfolio](https://codeby-bit.github.io/web-portfolio/) · [Download both projects](https://github.com/Codeby-bit/web-portfolio/archive/refs/heads/main.zip) · [Homepage source](./index.html)
 
 Two projects that turn user choices into transparent prices. Both run entirely in the browser using HTML, CSS and JavaScript, with no API keys, dependencies or build step.
 
@@ -8,13 +8,13 @@ Two projects that turn user choices into transparent prices. Both run entirely i
 
 ![Palace hotel at sunset](aurelle-udaipur/palace.webp)
 
-[Explore source](./aurelle-udaipur/)
+[Try the booking demo](https://codeby-bit.github.io/web-portfolio/aurelle-udaipur/index.html) · [Explore source](./aurelle-udaipur/)
 
 A fictional hotel site with a gallery, date validation, room filtering and itinerary review. Try four adults for two nights. Only the Pool Villa fits and the sample total is ₹76,000. Change to two adults to compare all three rooms. The demo does not check live inventory, send reservations or take payments.
 
 ## Cutlist
 
-[Explore source](./cutlist/)
+[Build a quote](https://codeby-bit.github.io/web-portfolio/cutlist/index.html) · [Explore source](./cutlist/)
 
 A pricing tool for freelance editors and designers. Each line multiplies the quantity by the rate. The discount applies to the subtotal. The sample starts at ₹11,000 and comes to ₹9,900 after 10% off. Use the print dialog to save a PDF. Refreshing resets the sample.
 
