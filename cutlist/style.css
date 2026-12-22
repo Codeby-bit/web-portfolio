@@ -1,0 +1,46 @@
+*{box-sizing:border-box}
+body{margin:auto;background:#f7f5ee;color:#211f1b;font:16px Arial,sans-serif;width:min(1100px,92%)}
+header,.line,.bottom,.total{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:24px 0;border-bottom:1px solid #d9d6ce;font-size:14px}
+strong{font-size:29px;letter-spacing:-1.6px}
+i,h1 span,aside small{color:#ff592c}
+i{letter-spacing:-2px;font-weight:1000}
+main{display:grid;grid-template-columns:1.3fr 1fr;gap:8%;margin:55px auto;align-items:start}
+small,.headings{font:bold 12px monospace;letter-spacing:1px}
+h1{font-size:clamp(42px,5vw,72px);margin:14px 0 0;letter-spacing:-.07em}
+p{color:#655f56;margin:10px 0 32px;line-height:1.55}
+label{font-size:14px;font-weight:bold}
+input,button{font:inherit;color:inherit;border-radius:9px;padding:12px;min-width:0}
+input{border:1px solid #dcd9ce;background:#fffefa;width:100%}
+#client{margin:9px 0 28px;font:16px Arial}
+.grid{display:grid;grid-template-columns:1fr 18% 24%;gap:3%;align-items:center;border-bottom:1px solid #dedbd1;padding:12px 0}
+.headings{text-transform:uppercase;color:#736e65}
+.bottom{margin-top:20px}
+button{border:none;cursor:pointer;background:transparent;font-weight:bold}
+#reset{padding-left:0;font-size:14px}
+#reset:hover{text-decoration:underline}
+#discount{width:77px;margin-left:6px}
+aside{background:#211f1b;color:#fffaf2;border-radius:20px;overflow:hidden;box-shadow:0 20px 40px #33220919}
+.art{background:#ff592c}
+svg{display:block;width:100%;height:118px}
+section{padding:32px}
+h2{font-size:32px;letter-spacing:-1px;margin:12px 0 25px;overflow-wrap:anywhere}
+.line{margin:17px 0;font-size:15px}
+#items,.total{border-bottom:1px dashed #69655d}
+.muted,footer{color:#cbc7bd}
+.total{border:0;border-top:1px dashed #69655d;padding:24px 0;flex-wrap:wrap}
+output{font-size:34px;font-weight:bold;letter-spacing:-1.5px}
+#print{background:#ff693c;width:100%;padding:17px;color:#211f1b}
+#print:hover{background:#ff906a}
+#print:disabled{opacity:.5;cursor:default}
+footer{text-align:center;font-size:12px;margin-top:20px}
+@media(max-width:850px){
+main{display:block;margin:30px auto}aside{margin:30px 0}section{padding:22px}
+header span{font-size:11px}.grid{font-size:14px}.grid input{padding:11px 5px;font-size:16px}
+.headings{font-size:11px}.bottom label,#reset{font-size:12px}
+}
+@media print{
+header,article,#print,.art{display:none}
+body,aside,section,aside small,.muted,footer{color:black;background:white;box-shadow:none}
+main{display:block;margin:0}aside{break-inside:avoid}
+}

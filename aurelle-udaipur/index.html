@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurelle Udaipur | A lakeside palace retreat</title>
+<meta name="description" content="Explore a fictional palace retreat in Udaipur. A hospitality design and booking concept by Vishal Jain.">
+<link href="style.css" rel="stylesheet"><script defer src="stay.js"></script></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="crest" viewBox="0 0 72 50"><g stroke="currentColor" fill="none" stroke-width="1.5">
+<path d="M8 40V24Q8 14 20 14Q20 9 27 8L36 2L45 8Q52 9 52 14Q64 14 64 24V40M2 40H70M12 45H60M24 49H48"/>
+<path d="M24 40a12 12 0 0 1 24 0M36 24V13M30 25l-4-9M24 28l-7-7M20 34l-8-4M42 25l4-9M48 28l7-7M52 34l8-4"/></g></symbol></svg>
+<main>
+<section class="hero" id="home">
+<img class="scene active" alt="Palace and pool on the lake at dusk" src="palace.webp" fetchpriority="high">
+<img class="scene" alt="Lake suite" src="lake.webp">
+<img class="scene" alt="Rooftop dining" src="dining.webp">
+<header>
+<button class="menu" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+<nav id="nav"><a href="#rooms">Rooms & Suites</a><a href="#dining">Dining</a><a href="#visit">Getting here</a></nav>
+<a class="brand" href="#home"><svg><use href="#crest"/></svg>AURELLE</a>
+<a class="reserve" href="#stay">Book a stay</a>
+</header>
+<div class="intro"><div class="tag">Udaipur, Rajasthan</div><h1>Life by the lake</h1>
+<p>A private palace retreat in the Aravalli hills</p></div>
+<div class="slides" aria-label="Hotel gallery"><button aria-label="Palace view" aria-pressed="true"></button><button aria-label="Suite view"></button><button aria-label="Dining view"></button></div>
+</section>
+<form id="stay">
+<label>Check-in<input id="arrival" type="date" required></label>
+<label>Check-out<input id="departure" type="date" required></label>
+<label>Guests<select id="guests"><option value="1">1 adult</option><option value="2" selected>2 adults</option><option value="3">3 adults</option><option value="4">4 adults</option></select></label>
+<button class="solid">Check availability</button>
+</form>
+<section id="rooms">
+<div class="tag">Accommodation</div><h2>Rooms & Suites</h2>
+<div class="cards"></div>
+</section>
+<section id="dining"><img loading="lazy" src="dining.webp" alt="Candlelit tables above the lake"><div>
+<div class="tag">Rooftop dining</div><h2>The Sunset Terrace</h2>
+<p>Take a seat as the lights come on across the water. The kitchen serves smoky kebabs, slow-cooked laal maas and warm breads straight from the tandoor.</p>
+<p>Daily from 6.30 pm to 10.30 pm</p><button class="link" id="food">View dinner menu</button></div></section>
+<section id="visit"><div class="tag">Getting here</div><h2>Arriving in Udaipur</h2><details><summary>Airport & railway transfers</summary>In this concept, a hotel car meets guests at Maharana Pratap Airport or Udaipur City railway station and takes them to the palace courtyard.</details>
+<details><summary>Check-in & departure</summary>Check-in begins at 2 pm. Check-out is by 11 am. Luggage storage is available on arrival day.</details>
+<details><summary>Can I make a real reservation?</summary>Aurelle is a fictional portfolio project. The booking demo uses sample rates, collects no payment and sends no reservation.</details></section>
+</main>
+<footer><a class="brand" href="#home"><svg><use href="#crest"/></svg>AURELLE</a><p>Udaipur, Rajasthan · India</p><p>Portfolio concept by Vishal Jain</p></footer>
+<dialog aria-labelledby="title"><button class="close" aria-label="Close">×</button><div id="panel"></div></dialog>
+</body></html>

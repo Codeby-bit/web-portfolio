@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vishal Jain — Selected web projects</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f8f7f2;color:#20231f;width:min(1120px,90%);margin:auto;font:16px/1.6 Arial,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #ccc;padding:24px 0}
+header strong{font-size:22px;letter-spacing:-1px}
+h1,h2{font:normal clamp(52px,7vw,100px)/1 Georgia;letter-spacing:-.055em;margin:0}
+h1{margin:64px 0 20px}
+h1 span{color:#d44c21}
+h2{font-size:40px;margin-top:22px}
+a{color:inherit;text-underline-offset:5px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:52px 0 72px}
+article{min-width:0}
+article>a:first-child{display:block;overflow:hidden;text-decoration:none}
+img,.tile{display:block;width:100%;aspect-ratio:1.65;object-fit:cover;transition:transform .45s}
+.tile{background:#22211d;color:#fff6e6;display:grid;place-items:center;font:bold clamp(46px,6vw,96px) Arial;letter-spacing:-.08em;position:relative;overflow:hidden}
+.tile:after{content:'';background:repeating-linear-gradient(115deg,#ff663a 0 6px,transparent 6px 12px);position:absolute;width:52%;aspect-ratio:1;border-radius:50%;bottom:-48%;right:-7%}
+i{color:#ff663a;margin-right:.12em}
+@media(prefers-reduced-motion:no-preference){article>a:hover :is(img,.tile){transform:scale(1.035)}}
+article p{min-height:3.2em}
+article a+a{margin-left:24px}
+footer{border-top:1px solid #ccc;border-bottom:none;font-size:14px}
+@media(max-width:780px){main{grid-template-columns:1fr;gap:48px}footer{flex-wrap:wrap}}
+</style></head>
+<body>
+<header><strong>Vishal Jain</strong><a href="https://github.com/Codeby-bit">GitHub profile</a></header>
+<h1>Selected web projects<span>.</span></h1>
+<p>Two interactive front-end projects built with HTML, CSS and JavaScript.</p>
+<main>
+<article><a href="aurelle-udaipur/index.html"><img src="aurelle-udaipur/palace.webp" alt="Open Aurelle Udaipur, a lakeside palace at sunset"></a>
+<h2>Aurelle Udaipur</h2><p>Explore a fictional hotel, compare rooms by guest capacity and calculate a stay in rupees.</p>
+<a href="aurelle-udaipur/index.html">Try booking demo</a><a href="https://github.com/Codeby-bit/web-portfolio/tree/main/aurelle-udaipur">View code</a></article>
+<article><a href="cutlist/index.html"><div class="tile"><div><i>///</i>cutlist</div></div></a>
+<h2>Cutlist</h2><p>Price a creative project, adjust the discount and print a client quote or save it as a PDF.</p>
+<a href="cutlist/index.html">Build a quote</a><a href="https://github.com/Codeby-bit/web-portfolio/tree/main/cutlist">View code</a></article>
+</main>
+<footer><span>Bhilwara, Rajasthan</span><span>AI-assisted portfolio concepts · Vishal Jain</span></footer>
+</body></html>

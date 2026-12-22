@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cutlist — Creative quote builder</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><strong><i>///</i> cutlist</strong><span>Vishal Jain &nbsp; / &nbsp; Portfolio demo</span></header>
+<main>
+<article>
+<small>01 &nbsp; / &nbsp; PROJECT ESTIMATE</small>
+<h1>Build a quote<span>.</span></h1>
+<p>Choose your creative services and adjust the rates.</p>
+<label>Prepared for<input id="client" maxlength="55" value="Studio Bloom" placeholder="Client or project"></label>
+<div class="grid headings"><b>Service</b><b>Qty</b><b>Rate (₹)</b></div>
+<div id="services"></div>
+<div class="bottom"><button id="reset">↺ &nbsp;Reset sample</button><label>Discount (%) <input id="discount" type="number" min="0" max="100" value="10"></label></div>
+</article>
+<aside>
+<div class="art"><svg viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true">
+<defs><pattern id="waves" width="12" height="110" patternUnits="userSpaceOnUse" patternTransform="skewX(-24)"><rect width="6" height="110" fill="#211f1b"/></pattern></defs>
+<circle cx="296" cy="56" r="96" fill="#ffe4b6"/><circle cx="231" cy="83" r="100" fill="url(#waves)"/><path d="M0 110L103 0v110z" fill="#211f1b"/>
+</svg></div>
+<section aria-live="polite">
+<small>QUOTE &nbsp; / &nbsp; <time></time></small>
+<h2 id="name"></h2>
+<div id="items"></div>
+<div class="line muted">Subtotal <span id="sub"></span></div>
+<div class="line muted">Discount <span id="saving"></span></div>
+<div class="total">Estimated total <output></output></div>
+<button id="print">Print / Save PDF &nbsp; ↗</button>
+<footer>Vishal Jain &nbsp; · &nbsp; Sample estimate in INR</footer>
+</section>
+</aside>
+</main>
+</body></html>
